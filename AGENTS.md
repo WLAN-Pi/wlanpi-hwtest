@@ -7,6 +7,7 @@
 - `tox` installs the package with the pinned dependencies on Python 3.13, byte-compiles it, runs `ruff check`, and checks formatting. CI runs the same.
 - Behavior changes need a run on a WLAN Pi Pro with Debian Trixie. Stop `wlanpi-fpms` first, because both programs drive the same display and buttons. Run `sudo hwtest`, plus `--oled` or `--buttonsmash` when the change touches the display or buttons. Start `wlanpi-fpms` again afterwards.
 - The fan tests leave GPIO 26 low. Restore it with `sudo pinctrl set 26 op dh`.
+- Document architectural decisions that are consequential or difficult to infer from the code. Explain why they were made, what constraints they impose and when relevant, their trade-offs. Remove obsolete decisions.
 
 ## Hardware and platform
 
