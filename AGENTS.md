@@ -1,5 +1,7 @@
 # Guidance for coding agents
 
+Follow the org-wide agent guidance in [WLAN-Pi/developers](https://github.com/WLAN-Pi/developers/blob/main/agents/AGENTS.md).
+
 `hwtest` is the WLAN Pi Pro hardware test suite. The pytest files under `hwtest/automated/` and `hwtest/interactive/` are the product: `hwtest` runs them on the device through `pytest.main()`. They are not unit tests, and they fail on a development host.
 
 ## Checks
